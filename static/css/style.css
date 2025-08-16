@@ -1,0 +1,41 @@
+
+:root {
+  --bg: #0b1020;
+  --card: #12183a;
+  --text: #e8ebff;
+  --muted: #9aa4d6;
+  --accent: #8ab4ff;
+  --accent-2: #b388ff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 800px at 10% 10%, #10183a, var(--bg));
+  color: var(--text);
+}
+.nav { display:flex; align-items:center; justify-content:space-between; padding:16px 24px; background:#0d1430; position:sticky; top:0; z-index:10; }
+.brand { font-weight:700; text-decoration:none; color:var(--text); }
+.links a { color: var(--muted); margin-left:16px; text-decoration:none; }
+.links a:hover { color: var(--text); }
+.container { padding: 24px; max-width: 1050px; margin: 0 auto; }
+.hero { padding: 48px 0; }
+.hero h1 { font-size: 40px; margin: 0 0 8px; }
+.accent { color: var(--accent); }
+.lead { color: var(--muted); max-width: 600px; }
+.btn { display:inline-block; padding:10px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border:none; color:#0b1020; font-weight:700; text-decoration:none; margin-right:8px; }
+.btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--accent); }
+.projects-preview h2 { margin-top: 40px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+.card { background: var(--card); padding:16px; border-radius:16px; box-shadow: 0 6px 24px rgba(0,0,0,0.25); }
+.card h3 { margin-top:0; }
+.stack span { display:inline-block; background:#1a2355; color:#cfe0ff; padding:4px 8px; border-radius: 999px; margin: 0 6px 6px 0; font-size: 12px; }
+.link { color: var(--accent); text-decoration: none; }
+.form { display:grid; gap:12px; max-width:520px; }
+label { display:grid; gap:6px; color:#c9d2ff; }
+input, textarea { padding:10px; border-radius: 10px; border:1px solid #2a3570; background:#0f173a; color:var(--text); }
+.flash { list-style:none; padding:0; }
+.flash li { padding:10px 12px; margin:10px 0; border-radius: 10px; }
+.flash .success { background:#133a1c; color:#d6ffd8; }
+.flash .error { background:#3a1313; color:#ffd6d6; }
+.site-footer { padding:24px; color: var(--muted); text-align:center; }
+.center { text-align:center; padding: 64px 0; }

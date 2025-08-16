@@ -1,0 +1,26 @@
+
+{% extends "base.html" %}
+{% block content %}
+  <section class="hero">
+      <h1>Hi, I'm <span class="accent">Your Name</span> 👋</h1>
+      <p class="lead">A CSE student exploring Flask, AI/ML, and full‑stack development.</p>
+      <a class="btn" href="{{ url_for('projects') }}">View Projects</a>
+      <a class="btn secondary" href="{{ url_for('contact') }}">Contact Me</a>
+  </section>
+
+  <section class="projects-preview">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+          {% for p in projects[:3] %}
+            <article class="card">
+                <h3>{{ p.title }}</h3>
+                <p>{{ p.desc }}</p>
+                <p class="stack">
+                    {% for s in p.stack %}<span>{{ s }}</span>{% endfor %}
+                </p>
+                <a class="link" href="{{ p.link }}" target="_blank" rel="noopener">Project Link →</a>
+            </article>
+          {% endfor %}
+      </div>
+  </section>
+{% endblock %}
